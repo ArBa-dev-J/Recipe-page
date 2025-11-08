@@ -158,3 +158,20 @@ flex-direction: column;
     padding-bottom: 35px;
 word-spacing: 20rem;
 }
+/* 
+------MEDIA_QUARIE------ */
+
+
+
+@media screen and (width >=386px) and (width <=1080px){
+    .figure__img--size{
+        width: auto;
+        
+    }
+
+    #figure__div--mediaquarie{
+       padding-left: 11rem;
+       padding-right: 11rem;
+      
+    }
+}
