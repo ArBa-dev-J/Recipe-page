@@ -63,17 +63,98 @@ header h1 {
   font-size: var(--h1-font-size);
 }
 
-section h2{
+section h2, ol li::marker {
   font-family: "Young Serif", serif;
   font-weight: 400;
   font-style: normal;
   font-size: var(--h2-font-size);
-  color:var(---Brown-800);
+  color: var(---Brown-800);
 }
 section h3{
-    font-family: "Young Serif", serif;
+  font-family: "Young Serif", serif;
   font-weight: 400;
   font-style: normal;
   font-size: var(--h3-font-size);
-  color:var(--Rose-800);
+  color: var(--Rose-800);
+}
+
+/* ----MAIN---- */
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+/* ---HEADER_AND_FIGURE--- */
+
+header {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  flex-direction: column;
+}
+
+.figure__img--size {
+  width: 70vw;
+  height: 90vh;
+}
+
+.figure__img--borderradius {
+  border-radius: 20px;
+}
+
+header h1,
+header p {
+  /* display: flex; */
+  justify-content: flex-start;
+  /* padding-left: 2vw; */
+}
+
+/* ------SECTION1------ */
+
+.section1__flex {
+  display: flex;
+  flex-direction: column;
+  /* margin-right: auto; */
+  /* padding-left: 14.5vw; */
+}
+
+ul li, ol li {  /*Affects section1, section2, section3 lists*/
+  padding: 10px;
+}
+
+li, .section4 p {
+  word-spacing: 3px;
+}
+
+.section1--bg {
+  background-color: var(--Rose-50);
+  width: 80%;
+  /* border: 2rem solid rgb(255, 255, 255); */
+  border-radius: 10px;
+  padding: 2rem;
+}
+
+/* -----SECTION2----- */
+
+.main--pos {
+  /* For section 2 and section 3*/
+  width: 80%;
+  padding: 2rem;
+}
+
+.section2-gottom-border, .section4 p{
+border-bottom: 2px solid var(--Rose-50)
+}
+
+/* ---SECTION_4----- */
+
+.section4__div--flex{
+display: flex;
+flex-direction: column;
+/* align-items: center; */
+}
+
+.section4__div--flex p{
+    padding-bottom: 35px;
+word-spacing: 20rem;
 }
